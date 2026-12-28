@@ -1,0 +1,52 @@
+{
+  "name": "dsh-jianhao-deskpet",
+  "version": "0.1.0",
+  "description": "Jianhao desktop pet for DeepSeek Harness: launches and controls a Windows Q-version desktop companion with tools for status, start, stop, and mood-aware reactions.",
+  "license": "MIT",
+  "author": "cobalt-otter-3230",
+  "homepage": "https://github.com/cobalt-otter-3230/dsh-jianhao-deskpet#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cobalt-otter-3230/dsh-jianhao-deskpet.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "desktop-pet",
+    "windows",
+    "jianhao"
+  ],
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "main.py",
+    "requirements.txt",
+    "deskpet",
+    "assets"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.3 <0.4.0",
+    "node": ">=20"
+  },
+  "os": [
+    "win32"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

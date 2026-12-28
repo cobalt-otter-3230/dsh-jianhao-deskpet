@@ -1,0 +1,7 @@
+- insert:
+    - id: jianhao-deskpet
+      name: dsh-jianhao-deskpet
+      config:
+        autoStart: true
+        greeting: true
+        python: python

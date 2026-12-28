@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Jianhao desktop pet",
+    "description": "Brings Jianhao, a Windows-only Q-version desktop companion, to your desktop and gives the agent tools to control him. When enabled he starts automatically in the bottom-right corner and reacts to clicks, head pats, drags, and menu choices with a reserved-but-secretly-affectionate mood. Use deskpet_status to check him, deskpet_start or deskpet_stop to control the process, and deskpet_react to deliver wave, pat, hop, or return from chat. Requires Windows 10/11 and Python 3.10+ with Pillow on the host. The bundle runs locally with no network access, credentials, or telemetry."
+  }
+}

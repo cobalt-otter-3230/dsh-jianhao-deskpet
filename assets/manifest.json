@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "canvas": [
+    420,
+    500
+  ],
+  "ground_y": 468.0,
+  "actions": {
+    "idle": {
+      "frames": [
+        "idle_00.png",
+        "idle_01.png",
+        "idle_02.png",
+        "idle_03.png",
+        "idle_04.png",
+        "idle_05.png",
+        "idle_06.png",
+        "idle_07.png"
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "wave": {
+      "frames": [
+        "wave_00.png",
+        "wave_01.png",
+        "wave_02.png",
+        "wave_03.png",
+        "wave_04.png",
+        "wave_05.png",
+        "wave_06.png",
+        "wave_07.png",
+        "wave_08.png",
+        "wave_09.png",
+        "wave_10.png",
+        "wave_11.png",
+        "wave_12.png",
+        "wave_13.png",
+        "wave_14.png",
+        "wave_15.png"
+      ],
+      "fps": 18,
+      "loop": true
+    },
+    "wave_warm": {
+      "frames": [
+        "wave_warm_00.png",
+        "wave_warm_01.png",
+        "wave_warm_02.png",
+        "wave_warm_03.png",
+        "wave_warm_04.png",
+        "wave_warm_05.png",
+        "wave_warm_06.png",
+        "wave_warm_07.png",
+        "wave_warm_08.png",
+        "wave_warm_09.png",
+        "wave_warm_10.png",
+        "wave_warm_11.png",
+        "wave_warm_12.png",
+        "wave_warm_13.png",
+        "wave_warm_14.png",
+        "wave_warm_15.png"
+      ],
+      "fps": 18,
+      "loop": true
+    },
+    "pat_shy": {
+      "frames": [
+        "pat_shy_00.png",
+        "pat_shy_01.png",
+        "pat_shy_02.png",
+        "pat_shy_03.png",
+        "pat_shy_04.png",
+        "pat_shy_05.png",
+        "pat_shy_06.png",
+        "pat_shy_07.png"
+      ],
+      "fps": 10,
+      "loop": true
+    },
+    "pat": {
+      "frames": [
+        "pat_00.png",
+        "pat_01.png",
+        "pat_02.png",
+        "pat_03.png",
+        "pat_04.png",
+        "pat_05.png",
+        "pat_06.png",
+        "pat_07.png"
+      ],
+      "fps": 10,
+      "loop": true
+    },
+    "air": {
+      "frames": [
+        "air_00.png",
+        "air_01.png",
+        "air_02.png",
+        "air_03.png",
+        "air_04.png",
+        "air_05.png"
+      ],
+      "fps": 12,
+      "loop": true
+    },
+    "land": {
+      "frames": [
+        "land_00.png",
+        "land_01.png",
+        "land_02.png",
+        "land_03.png",
+        "land_04.png",
+        "land_05.png",
+        "land_06.png",
+        "land_07.png"
+      ],
+      "fps": 22,
+      "loop": false
+    },
+    "hop": {
+      "frames": [
+        "hop_00.png",
+        "hop_01.png",
+        "hop_02.png",
+        "hop_03.png",
+        "hop_04.png",
+        "hop_05.png",
+        "hop_06.png",
+        "hop_07.png",
+        "hop_08.png",
+        "hop_09.png",
+        "hop_10.png",
+        "hop_11.png",
+        "hop_12.png",
+        "hop_13.png",
+        "hop_14.png",
+        "hop_15.png",
+        "hop_16.png",
+        "hop_17.png",
+        "hop_18.png",
+        "hop_19.png",
+        "hop_20.png",
+        "hop_21.png",
+        "hop_22.png",
+        "hop_23.png"
+      ],
+      "fps": 24,
+      "loop": false
+    }
+  },
+  "blink": {
+    "frames": [
+      "blink_half.png",
+      "blink_closed.png",
+      "blink_half.png"
+    ],
+    "durations": [
+      0.07,
+      0.1,
+      0.07
+    ]
+  },
+  "hearts": {
+    "frames": [
+      "hearts_00.png",
+      "hearts_01.png",
+      "hearts_02.png",
+      "hearts_03.png",
+      "hearts_04.png",
+      "hearts_05.png",
+      "hearts_06.png",
+      "hearts_07.png",
+      "hearts_08.png",
+      "hearts_09.png",
+      "hearts_10.png",
+      "hearts_11.png",
+      "hearts_12.png",
+      "hearts_13.png",
+      "hearts_14.png",
+      "hearts_15.png",
+      "hearts_16.png",
+      "hearts_17.png"
+    ],
+    "shy_frames": [
+      "hearts_shy_00.png",
+      "hearts_shy_01.png",
+      "hearts_shy_02.png",
+      "hearts_shy_03.png",
+      "hearts_shy_04.png",
+      "hearts_shy_05.png",
+      "hearts_shy_06.png",
+      "hearts_shy_07.png",
+      "hearts_shy_08.png",
+      "hearts_shy_09.png",
+      "hearts_shy_10.png",
+      "hearts_shy_11.png",
+      "hearts_shy_12.png",
+      "hearts_shy_13.png",
+      "hearts_shy_14.png",
+      "hearts_shy_15.png",
+      "hearts_shy_16.png",
+      "hearts_shy_17.png"
+    ],
+    "fps": 12
+  }
+}

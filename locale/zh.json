@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "建豪桌面宠物",
+    "description": "把「闷骚系」Q 版少年建豪带到 Windows 桌面，并向 Agent 提供控制工具。启用后默认自动在右下角出现：表面淡定嘴硬，连续被戳三下或很快再顺一次毛就会破防，漏出藏不住的笑和成串小爱心。可用 deskpet_status 查看状态、deskpet_start / deskpet_stop 启停、deskpet_react 在对话里触发挥手、顺毛、蹦跳或回到右下角。需要 Windows 10/11，以及已安装 Pillow 的 Python 3.10+。完全本地运行，不联网、不需要凭据、不采集遥测。"
+  }
+}
